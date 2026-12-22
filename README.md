@@ -57,7 +57,7 @@ custom role) against an ephemeral loopback server.
 | `app.js`, `app.css`, `index.html` | Browser client |
 | `verify_foundry.py` | Preflight and opt-in inference verification |
 | `test_*.py` | 77 unit and behaviour tests |
-| `artifacts/` | Offline report PDF, evidence example, five screenshots |
+| `HireBrief_offline_report.pdf`, `hirebrief-report-390/768/1024/1280/1440.png`, `HireBrief_evidence_example.json` | Report PDF, five screenshots and the evidence example, at the repository root |
 | `PROJECT_README.md` | The project's own README, unchanged apart from one added line |
 
 ## Changes made to publish this repository
@@ -72,5 +72,7 @@ custom role) against an ephemeral loopback server.
    entry point, and one line documenting `HIRING_ENDPOINT` was added to its Foundry section.
 3. `RELEASE_MANIFEST.json` was regenerated for the file set in this repository after those
    edits, so its hashes match what is here.
+4. GitHub's web uploader cannot keep a subfolder, so the seven files that sit under
+   `artifacts/` in the submitted zip are at the repository root here. Nothing else moved.
 
 Everything else is the work as it stood on 15 December 2026.
