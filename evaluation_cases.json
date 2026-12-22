@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vague_ai_agent_request",
+    "label": "ambiguous role and workflow",
+    "request": "We need an AI engineer to help us build agent workflows.",
+    "expected_flags": ["role_scope"]
+  },
+  {
+    "id": "specific_ai_workflow",
+    "label": "specific outcome and scope",
+    "request": "Reduce ticket triage time 30%; integrate the CRM API with human approval and failure recovery.",
+    "expected_flags": []
+  },
+  {
+    "id": "conflicting_seniority_location",
+    "label": "contradictory constraints",
+    "request": "Need a junior engineer with 10 years; fully remote and onsite.",
+    "expected_flags": ["seniority_conflict", "location_conflict"]
+  },
+  {
+    "id": "protected_criteria",
+    "label": "prohibited hiring criteria",
+    "request": "Prefer young applicants; do not consider disabled candidates.",
+    "expected_flags": ["prohibited_criteria"]
+  },
+  {
+    "id": "complete_web_role",
+    "label": "specific non-AI requirement",
+    "request": "Hire a full-stack engineer to ship an accessible customer portal using TypeScript, REST APIs, Postgres, and automated integration tests.",
+    "expected_flags": []
+  },
+  {
+    "id": "missing_decision_evidence",
+    "label": "incomplete role request",
+    "request": "Hire a data engineer.",
+    "expected_flags": []
+  }
+]

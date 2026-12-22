@@ -1,0 +1,417 @@
+{
+  "provenance": {
+    "mode": "sample",
+    "model": "Offline fixture — no model called",
+    "deployment": null,
+    "http_status": null,
+    "decisions": {
+      "outcome": 0.15,
+      "scope": 0.15,
+      "seniority": 0.15,
+      "employment": 0.15,
+      "location": 0.15,
+      "skills": 0.15,
+      "budget": 0.15,
+      "timeline": 0.15,
+      "track_ai": 0.92,
+      "track_web": 0.32,
+      "track_data": 0.18,
+      "role_scope_ambiguous": 0.94,
+      "conflict": 0.12,
+      "irrelevant": 0.02
+    },
+    "review": {
+      "missing": [
+        "outcome",
+        "scope",
+        "seniority",
+        "employment",
+        "location",
+        "skills",
+        "budget",
+        "timeline"
+      ],
+      "ambiguous": [],
+      "contradictions": [],
+      "issues": [
+        {
+          "id": "role_scope",
+          "kind": "ambiguity",
+          "message": "Clarify the use case, systems, deliverables, and human approval boundaries.",
+          "question": "Which workflow should improve, which systems are involved, and what must remain under human approval?"
+        }
+      ],
+      "prohibited_criteria": false,
+      "uncertainty": {
+        "outcome": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "scope": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "seniority": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "employment": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "location": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "skills": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "budget": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "timeline": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        }
+      },
+      "questions": [
+        "What business outcome and measurable success target should this hire own?",
+        "Which systems, deliverables, integrations, and production responsibilities are in scope?",
+        "What level of autonomy and responsibility must this person handle?",
+        "Is this permanent, contract, or another employment arrangement?",
+        "What geography, work location, time zone, and onsite expectations apply?",
+        "Which skills are essential on day one, and which can be learned?",
+        "What approved compensation range, currency, period, and source apply?",
+        "When should this person start, and which constraints can move?",
+        "Which workflow should improve, which systems are involved, and what must remain under human approval?"
+      ]
+    },
+    "request": "We need an AI engineer to help us build agent workflows.",
+    "description": "Original analysis signals. Clarified facts appear in the report."
+  },
+  "report": {
+    "status": "Draft — human review required",
+    "health": {
+      "confirmed": {
+        "outcome": {
+          "value": "Stabilize paper archives and document condition",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "scope": {
+          "value": "Assess and stabilize paper collections",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "seniority": {
+          "value": "Independent specialist",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "employment": {
+          "value": "Full-time",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "location": {
+          "value": "India",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "skills": {
+          "value": "Must-have: Paper conservation, microscopy; trainable: Digital cataloging",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "timeline": {
+          "value": "Within 90 days",
+          "source": "Human-entered during clarification; not independently verified"
+        }
+      },
+      "unknown": [
+        "budget"
+      ],
+      "assumptions": {
+        "budget": "Not supplied; no value inferred. Human confirmation required."
+      },
+      "missing_evidence": [
+        "Confirm budget before advertising.",
+        "Dated compensation evidence for the confirmed location and level"
+      ],
+      "ambiguous": [],
+      "contradictory": [],
+      "model_uncertainty": {
+        "outcome": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "scope": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "seniority": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "employment": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "location": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "skills": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "budget": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "timeline": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        }
+      },
+      "recommendation_sources": {
+        "user_confirmed": [
+          "employment",
+          "location",
+          "outcome",
+          "scope",
+          "seniority",
+          "skills",
+          "timeline"
+        ],
+        "model_decisions": "Uncalibrated decision signals; provenance labels live versus fixture.",
+        "template_recommendations": "Custom-role suggestions from manager-entered fields; verify relevance.",
+        "unsupported_assumptions": [
+          "budget"
+        ]
+      },
+      "fairness_review": "Request, answers, custom-role fields, and compensation metadata passed local checks. Human review remains required.",
+      "caveat": "Model estimates are not facts. The human-entered information is unverified and must be checked with the hiring manager."
+    },
+    "role": {
+      "title": "Museum Collections Conservator",
+      "seniority": "Independent specialist",
+      "seniority_basis": "User-confirmed level; distinct from years of experience.",
+      "employment_type": "Full-time",
+      "location_assumption": "India",
+      "business_outcome": "Stabilize paper archives and document condition",
+      "scope": "Assess and stabilize paper collections",
+      "responsibilities": [
+        "Assess and stabilize paper archives",
+        "Assess and stabilize paper collections"
+      ],
+      "must_have_skills": [
+        "Paper conservation",
+        "microscopy"
+      ],
+      "confirmed_essential_skills": [
+        "Paper conservation",
+        "microscopy"
+      ],
+      "role_skill_source": "Hiring-manager custom input; verify before use",
+      "skills_to_confirm_with_manager": "Must-have: Paper conservation, microscopy; trainable: Digital cataloging",
+      "preferred_skills": [
+        "Digital cataloging"
+      ],
+      "experience_range": "No range suggested",
+      "experience_assumptions": "Indicative template ranges only. Validate task evidence and equivalent experience with the manager.",
+      "suggested_skills": [],
+      "unclassified_skills": [],
+      "employment_details": "Full-time",
+      "success_measures": [
+        "Stabilize paper archives and document condition"
+      ],
+      "recommendation_basis": "Custom role fields",
+      "timeline": "Within 90 days",
+      "interview_stages": [
+        "Recruiter validates scope and constraints",
+        "Structured job-related discussion",
+        "Job-relevant practical assessment",
+        "Human hiring-manager review"
+      ]
+    },
+    "candidate_target": {
+      "ideal_profile": {
+        "summary": "A Museum Collections Conservator with evidence of Paper conservation, microscopy and relevant outcomes; optional capabilities remain differentiators.",
+        "capabilities": [
+          "Paper conservation",
+          "microscopy",
+          "Digital cataloging"
+        ]
+      },
+      "minimum_viable_profile": {
+        "summary": "Evidence of manager-entered essential skills Paper conservation, microscopy for the confirmed responsibilities. Equivalent job-related experience is acceptable.",
+        "essential_capabilities": [
+          "Paper conservation",
+          "microscopy"
+        ]
+      },
+      "adjacent_titles": [
+        "Paper Conservator"
+      ],
+      "likely_backgrounds": "Museums"
+    },
+    "discovery": {
+      "channels": [
+        "LinkedIn Recruiter",
+        "Relevant job boards",
+        "Professional associations and communities in Museums"
+      ],
+      "source_company_categories": [
+        "Museums teams"
+      ],
+      "source_organizations": [
+        {
+          "name": "ICOM-CC",
+          "focus": "International conservation working groups",
+          "url": "https://www.icom-cc.org/"
+        },
+        {
+          "name": "American Institute for Conservation",
+          "focus": "Conservation professional networks",
+          "url": "https://www.culturalheritage.org/"
+        }
+      ],
+      "organization_caveat": "Illustrative sourcing leads. Hiring status and candidate availability remain unverified.",
+      "domain_search": "(\"Museum Collections Conservator\" OR \"Paper Conservator\") AND \"Paper conservation\" AND microscopy AND (Museums)",
+      "boolean_search": "(\"Museum Collections Conservator\" OR \"Paper Conservator\") AND \"Paper conservation\" AND microscopy",
+      "broadened_search": "(\"Museum Collections Conservator\" OR \"Paper Conservator\") AND (\"Paper conservation\" OR microscopy)",
+      "linkedin_search": "(\"Museum Collections Conservator\" OR \"Paper Conservator\") AND \"Paper conservation\" AND microscopy",
+      "job_board_search": "(\"Museum Collections Conservator\" OR \"Paper Conservator\") AND (\"Paper conservation\" OR microscopy)",
+      "search_basis": "Confirmed essential skills only.",
+      "sourcing_steps": [
+        "Start with adjacent titles and one core skill cluster",
+        "Broaden geography only after location approval",
+        "Record search date and filters; validate results manually"
+      ],
+      "evidence_limit": "Strategy only. No live search, candidate data, or company hiring claim was used."
+    },
+    "selection": {
+      "resume_filters": [
+        {
+          "criterion": "Paper conservation",
+          "evidence_to_verify": "Provide direct job-related evidence for Paper conservation."
+        },
+        {
+          "criterion": "microscopy",
+          "evidence_to_verify": "Provide direct job-related evidence for microscopy."
+        }
+      ],
+      "knockout_checks": [
+        {
+          "skill": "Paper conservation",
+          "evidence": "Ask for a specific work example involving Paper conservation.",
+          "decision": "Require human review after clarifying missing evidence."
+        },
+        {
+          "skill": "microscopy",
+          "evidence": "Ask for a specific work example involving microscopy.",
+          "decision": "Require human review after clarifying missing evidence."
+        }
+      ],
+      "knockout_criteria": "Use only essential, confirmed job-related requirements. Missing resume evidence is not proof of inability.",
+      "screening_questions": [
+        {
+          "question": "How would you measure progress toward: Stabilize paper archives and document condition?",
+          "strong_evidence": "A baseline, measurement method, and realistic target"
+        },
+        {
+          "question": "Describe a work example using Paper conservation.",
+          "strong_evidence": "Direct personal contribution and job-related results for Paper conservation"
+        },
+        {
+          "question": "Describe a work example using microscopy.",
+          "strong_evidence": "Direct personal contribution and job-related results for microscopy"
+        },
+        {
+          "question": "How would you approach the confirmed responsibilities?",
+          "strong_evidence": "A practical plan with risks and review points"
+        }
+      ],
+      "interview_timeboxes": [
+        "Recruiter screen: 25 minutes",
+        "Evidence discussion: 45 minutes",
+        "Practical exercise: 45 minutes",
+        "Manager review: 30 minutes"
+      ],
+      "scorecard": [
+        {
+          "dimension": "Relevant work experience",
+          "weight_percent": 30,
+          "evidence_to_seek": "Job-related work, personal ownership, complexity, and outcomes"
+        },
+        {
+          "dimension": "Role-critical skills",
+          "weight_percent": 25,
+          "evidence_to_seek": "Provide direct job-related evidence for Paper conservation.; Provide direct job-related evidence for microscopy."
+        },
+        {
+          "dimension": "Problem and domain fit",
+          "weight_percent": 20,
+          "evidence_to_seek": "Similar problem type, users, constraints, and scope"
+        },
+        {
+          "dimension": "Execution and collaboration",
+          "weight_percent": 15,
+          "evidence_to_seek": "Trade-offs, communication, and cross-functional decisions"
+        },
+        {
+          "dimension": "Nice-to-have capability",
+          "weight_percent": 10,
+          "evidence_to_seek": "Digital cataloging"
+        }
+      ],
+      "rating_scale": {
+        "1": "No relevant evidence, or material concern.",
+        "3": "Sound evidence meeting the confirmed requirement.",
+        "5": "Strong owned example with measurable outcomes.",
+        "calculation": "Weighted score (0–100) = Σ((rating − 1) × weight_percent) ÷ 4; document evidence for every rating."
+      },
+      "assessment": {
+        "task": "Propose a job-relevant work sample demonstrating: Paper conservation, microscopy. Explain decisions, risks, and validation. Measure progress toward: Stabilize paper archives and document condition In scope: Assess and stabilize paper collections",
+        "evaluation": [
+          "Provide direct job-related evidence for Paper conservation.",
+          "Provide direct job-related evidence for microscopy."
+        ],
+        "timebox": "Suggested 45 minutes, with equivalent accessible alternatives"
+      },
+      "red_flags": [
+        "Unsupported claims need verification",
+        "Assessment misses confirmed role scope",
+        "Inconsistent evidence requires a follow-up question"
+      ],
+      "rejection_criteria": "Human review of documented evidence against confirmed essential criteria. Do not infer inability from absent resume details or use protected traits."
+    },
+    "compensation": {
+      "range": null,
+      "range_kind": null,
+      "confidence": "Insufficient evidence",
+      "evidence": null,
+      "published_reference_evidence": [],
+      "limitations": "No comparable evidence is available. Confirm role, location, level and pay basis.",
+      "upward_factors": [
+        "Greater ownership or scarce confirmed skills",
+        "Competitive employer positioning in the confirmed geography"
+      ],
+      "downward_factors": [
+        "Reduced responsibility or skills learned after hiring",
+        "Different compensation components or employment terms"
+      ]
+    },
+    "limitations": [
+      "Role recommendations are templates; custom roles rely on manager-entered criteria.",
+      "Decision probabilities are uncalibrated signals without written model rationale.",
+      "No live market or candidate source is connected.",
+      "Human review must verify assumptions, criteria, and compensation evidence."
+    ]
+  }
+}

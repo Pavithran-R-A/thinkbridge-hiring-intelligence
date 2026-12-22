@@ -1,0 +1,433 @@
+{
+  "provenance": {
+    "mode": "sample",
+    "model": "Offline fixture — no model called",
+    "deployment": null,
+    "http_status": null,
+    "decisions": {
+      "outcome": 0.15,
+      "scope": 0.15,
+      "seniority": 0.15,
+      "employment": 0.15,
+      "location": 0.15,
+      "skills": 0.15,
+      "budget": 0.15,
+      "timeline": 0.15,
+      "track_ai": 0.92,
+      "track_web": 0.32,
+      "track_data": 0.18,
+      "role_scope_ambiguous": 0.94,
+      "conflict": 0.12,
+      "irrelevant": 0.02
+    },
+    "review": {
+      "missing": [
+        "outcome",
+        "scope",
+        "seniority",
+        "employment",
+        "location",
+        "skills",
+        "budget",
+        "timeline"
+      ],
+      "ambiguous": [],
+      "contradictions": [],
+      "issues": [
+        {
+          "id": "role_scope",
+          "kind": "ambiguity",
+          "message": "Clarify the use case, systems, deliverables, and human approval boundaries.",
+          "question": "Which workflow should improve, which systems are involved, and what must remain under human approval?"
+        }
+      ],
+      "prohibited_criteria": false,
+      "uncertainty": {
+        "outcome": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "scope": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "seniority": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "employment": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "location": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "skills": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "budget": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        },
+        "timeline": {
+          "probability": 0.15,
+          "interpretation": "decision estimate; uncalibrated"
+        }
+      },
+      "questions": [
+        "What business outcome and measurable success target should this hire own?",
+        "Which systems, deliverables, integrations, and production responsibilities are in scope?",
+        "What level of autonomy and responsibility must this person handle?",
+        "Is this permanent, contract, or another employment arrangement?",
+        "What geography, work location, time zone, and onsite expectations apply?",
+        "Which skills are essential on day one, and which can be learned?",
+        "What approved compensation range, currency, period, and source apply?",
+        "When should this person start, and which constraints can move?",
+        "Which workflow should improve, which systems are involved, and what must remain under human approval?"
+      ]
+    },
+    "request": "We need an AI engineer to help us build agent workflows.",
+    "description": "Original analysis signals. Clarified facts appear in the report."
+  },
+  "report": {
+    "status": "Draft — human review required",
+    "health": {
+      "confirmed": {
+        "outcome": {
+          "value": "Reduce support triage time by 20%",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "scope": {
+          "value": "Integrate support APIs with human approval",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "seniority": {
+          "value": "Junior",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "employment": {
+          "value": "Full-time",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "location": {
+          "value": "India",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "skills": {
+          "value": "Must-have: Python, REST APIs; trainable: Kubernetes",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "timeline": {
+          "value": "Within 90 days",
+          "source": "Human-entered during clarification; not independently verified"
+        }
+      },
+      "unknown": [
+        "budget"
+      ],
+      "assumptions": {
+        "budget": "Not supplied; no value inferred. Human confirmation required."
+      },
+      "missing_evidence": [
+        "Confirm budget before advertising.",
+        "Dated compensation evidence for the confirmed location and level"
+      ],
+      "ambiguous": [],
+      "contradictory": [],
+      "model_uncertainty": {
+        "outcome": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "scope": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "seniority": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "employment": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "location": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "skills": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "budget": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "timeline": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        }
+      },
+      "recommendation_sources": {
+        "user_confirmed": [
+          "employment",
+          "location",
+          "outcome",
+          "scope",
+          "seniority",
+          "skills",
+          "timeline"
+        ],
+        "model_decisions": "Uncalibrated decision signals; provenance labels live versus fixture.",
+        "template_recommendations": "Role-track suggestions; recruiter must confirm relevance.",
+        "unsupported_assumptions": [
+          "budget"
+        ]
+      },
+      "fairness_review": "Request, answers, custom-role fields, and compensation metadata passed local checks. Human review remains required.",
+      "caveat": "Model estimates are not facts. The human-entered information is unverified and must be checked with the hiring manager."
+    },
+    "role": {
+      "title": "Applied AI / Agent Workflow Engineer",
+      "seniority": "Junior",
+      "seniority_basis": "User-confirmed level; distinct from years of experience.",
+      "employment_type": "Full-time",
+      "location_assumption": "India",
+      "business_outcome": "Reduce support triage time by 20%",
+      "scope": "Integrate support APIs with human approval",
+      "responsibilities": [
+        "Integrate support APIs with human approval",
+        "Implement, test, and document agreed systems",
+        "Collaborate with the hiring manager and relevant teams"
+      ],
+      "must_have_skills": [
+        "Python",
+        "REST APIs"
+      ],
+      "confirmed_essential_skills": [
+        "Python",
+        "REST APIs"
+      ],
+      "role_skill_source": "Role template plus confirmed clarification; verify relevance",
+      "skills_to_confirm_with_manager": "Must-have: Python, REST APIs; trainable: Kubernetes",
+      "preferred_skills": [
+        "Kubernetes",
+        "Agent orchestration",
+        "Retrieval systems",
+        "Observability"
+      ],
+      "experience_range": "0–2 years",
+      "experience_assumptions": "Indicative template ranges only. Validate task evidence and equivalent experience with the manager.",
+      "suggested_skills": [
+        "Software engineering fundamentals",
+        "API and tool integration",
+        "AI workflow evaluation and failure handling"
+      ],
+      "unclassified_skills": [],
+      "employment_details": "Full-time",
+      "success_measures": [
+        "Reduce support triage time by 20%"
+      ],
+      "recommendation_basis": "Role-track template plus confirmed manager input",
+      "timeline": "Within 90 days",
+      "interview_stages": [
+        "Recruiter validates scope and constraints",
+        "Structured job-related discussion",
+        "Job-relevant practical assessment",
+        "Human hiring-manager review"
+      ]
+    },
+    "candidate_target": {
+      "ideal_profile": {
+        "summary": "A Applied AI / Agent Workflow Engineer with evidence of Python, REST APIs and relevant outcomes; optional capabilities remain differentiators.",
+        "capabilities": [
+          "Python",
+          "REST APIs",
+          "Kubernetes",
+          "Agent orchestration",
+          "Retrieval systems",
+          "Observability"
+        ]
+      },
+      "minimum_viable_profile": {
+        "summary": "Evidence of Python, REST APIs for the confirmed responsibilities. Equivalent job-related experience is acceptable.",
+        "essential_capabilities": [
+          "Python",
+          "REST APIs"
+        ]
+      },
+      "adjacent_titles": [
+        "AI Application Engineer",
+        "LLM Engineer",
+        "Automation Engineer"
+      ],
+      "likely_backgrounds": "Product engineering, workflow automation, and applied AI teams"
+    },
+    "discovery": {
+      "channels": [
+        "LinkedIn Recruiter",
+        "Relevant job boards",
+        "Professional associations and communities in Product engineering, workflow automation, and applied AI teams"
+      ],
+      "source_company_categories": [
+        "AI application teams",
+        "SaaS integration teams",
+        "Open-source agent communities"
+      ],
+      "source_organizations": [
+        {
+          "name": "Microsoft",
+          "focus": "AI application platforms",
+          "url": "https://azure.microsoft.com/en-us/products/ai-foundry/tools"
+        },
+        {
+          "name": "Google Cloud",
+          "focus": "AI platform engineering",
+          "url": "https://cloud.google.com/gemini/platform"
+        },
+        {
+          "name": "Salesforce",
+          "focus": "AI-enabled business workflows",
+          "url": "https://www.salesforce.com/artificial-intelligence/"
+        }
+      ],
+      "organization_caveat": "Illustrative sourcing leads. Hiring status and candidate availability remain unverified.",
+      "domain_search": null,
+      "boolean_search": "(\"Applied AI / Agent Workflow Engineer\" OR \"AI Application Engineer\" OR \"LLM Engineer\" OR \"Automation Engineer\") AND Python AND \"REST APIs\"",
+      "broadened_search": "(\"Applied AI / Agent Workflow Engineer\" OR \"AI Application Engineer\" OR \"LLM Engineer\" OR \"Automation Engineer\") AND (Python OR \"REST APIs\")",
+      "linkedin_search": "(\"Applied AI / Agent Workflow Engineer\" OR \"AI Application Engineer\" OR \"LLM Engineer\" OR \"Automation Engineer\") AND Python AND \"REST APIs\"",
+      "job_board_search": "(\"Applied AI / Agent Workflow Engineer\" OR \"AI Application Engineer\" OR \"LLM Engineer\" OR \"Automation Engineer\") AND (Python OR \"REST APIs\")",
+      "search_basis": "Confirmed essential skills only.",
+      "sourcing_steps": [
+        "Start with adjacent titles and one core skill cluster",
+        "Broaden geography only after location approval",
+        "Record search date and filters; validate results manually"
+      ],
+      "evidence_limit": "Strategy only. No live search, candidate data, or company hiring claim was used."
+    },
+    "selection": {
+      "resume_filters": [
+        {
+          "criterion": "Python",
+          "evidence_to_verify": "Provide direct job-related evidence for Python."
+        },
+        {
+          "criterion": "REST APIs",
+          "evidence_to_verify": "Provide direct job-related evidence for REST APIs."
+        }
+      ],
+      "knockout_checks": [
+        {
+          "skill": "Python",
+          "evidence": "Ask for a specific work example involving Python.",
+          "decision": "Require human review after clarifying missing evidence."
+        },
+        {
+          "skill": "REST APIs",
+          "evidence": "Ask for a specific work example involving REST APIs.",
+          "decision": "Require human review after clarifying missing evidence."
+        }
+      ],
+      "knockout_criteria": "Use only essential, confirmed job-related requirements. Missing resume evidence is not proof of inability.",
+      "screening_questions": [
+        {
+          "question": "How would you measure progress toward: Reduce support triage time by 20%?",
+          "strong_evidence": "A baseline, measurement method, and realistic target"
+        },
+        {
+          "question": "Describe a work example using Python.",
+          "strong_evidence": "Direct personal contribution and job-related results for Python"
+        },
+        {
+          "question": "Describe a work example using REST APIs.",
+          "strong_evidence": "Direct personal contribution and job-related results for REST APIs"
+        }
+      ],
+      "interview_timeboxes": [
+        "Recruiter screen: 25 minutes",
+        "Evidence discussion: 45 minutes",
+        "Practical exercise: 45 minutes",
+        "Manager review: 30 minutes"
+      ],
+      "scorecard": [
+        {
+          "dimension": "Relevant work experience",
+          "weight_percent": 30,
+          "evidence_to_seek": "Job-related work, personal ownership, complexity, and outcomes"
+        },
+        {
+          "dimension": "Role-critical skills",
+          "weight_percent": 25,
+          "evidence_to_seek": "Provide direct job-related evidence for Python.; Provide direct job-related evidence for REST APIs."
+        },
+        {
+          "dimension": "Problem and domain fit",
+          "weight_percent": 20,
+          "evidence_to_seek": "Similar problem type, users, constraints, and scope"
+        },
+        {
+          "dimension": "Execution and collaboration",
+          "weight_percent": 15,
+          "evidence_to_seek": "Trade-offs, communication, and cross-functional decisions"
+        },
+        {
+          "dimension": "Nice-to-have capability",
+          "weight_percent": 10,
+          "evidence_to_seek": "Kubernetes; Agent orchestration; Retrieval systems; Observability"
+        }
+      ],
+      "rating_scale": {
+        "1": "No relevant evidence, or material concern.",
+        "3": "Sound evidence meeting the confirmed requirement.",
+        "5": "Strong owned example with measurable outcomes.",
+        "calculation": "Weighted score (0–100) = Σ((rating − 1) × weight_percent) ÷ 4; document evidence for every rating."
+      },
+      "assessment": {
+        "task": "Propose a job-relevant work sample demonstrating: Python, REST APIs. Explain decisions, risks, and validation. Measure progress toward: Reduce support triage time by 20% In scope: Integrate support APIs with human approval",
+        "evaluation": [
+          "Provide direct job-related evidence for Python.",
+          "Provide direct job-related evidence for REST APIs."
+        ],
+        "timebox": "Suggested 45 minutes, with equivalent accessible alternatives"
+      },
+      "red_flags": [
+        "Unsupported claims need verification",
+        "Assessment misses confirmed role scope",
+        "Inconsistent evidence requires a follow-up question"
+      ],
+      "rejection_criteria": "Human review of documented evidence against confirmed essential criteria. Do not infer inability from absent resume details or use protected traits."
+    },
+    "compensation": {
+      "range": null,
+      "range_kind": null,
+      "confidence": "Insufficient evidence",
+      "evidence": null,
+      "published_reference_evidence": [],
+      "limitations": "No comparable evidence is available. Confirm role, location, level and pay basis.",
+      "upward_factors": [
+        "Greater ownership or scarce confirmed skills",
+        "Competitive employer positioning in the confirmed geography"
+      ],
+      "downward_factors": [
+        "Reduced responsibility or skills learned after hiring",
+        "Different compensation components or employment terms"
+      ]
+    },
+    "limitations": [
+      "Role recommendations are templates; custom roles rely on manager-entered criteria.",
+      "Decision probabilities are uncalibrated signals without written model rationale.",
+      "No live market or candidate source is connected.",
+      "Human review must verify assumptions, criteria, and compensation evidence."
+    ]
+  }
+}

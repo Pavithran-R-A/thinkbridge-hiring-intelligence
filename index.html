@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153b38">
+  <title>HireBrief | Hiring Intelligence</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/" aria-label="HireBrief home">HB<span>.</span></a>
+      <div><p class="eyebrow">RECRUITMENT INTELLIGENCE</p><h1>HireBrief</h1></div>
+      <p class="header-note">A clear hiring plan starts with better questions.</p>
+    </div>
+  </header>
+  <main>
+    <nav class="steps" aria-label="Workflow steps">
+      <span><b>01</b> Validate the ask</span><span><b>02</b> Review gaps</span><span><b>03</b> Build the plan</span>
+    </nav>
+    <div id="configStatus" class="notice" role="status" aria-live="polite">Checking local configuration…</div>
+
+    <section class="panel" id="input" aria-labelledby="input-title">
+      <div class="section-heading"><span class="step-number">01</span><div><p class="eyebrow">START WITH THE REQUEST</p><h2 id="input-title">What needs to change?</h2></div></div>
+      <p class="hint">Describe the business need. Keep names, candidate details, and confidential data out.</p>
+      <label for="request">Hiring request</label>
+      <textarea id="request" maxlength="6000" placeholder="Example: We need an AI engineer to help us build agent workflows." aria-describedby="request-help request-count"></textarea>
+      <div class="input-footer"><span id="request-help" class="hint">Up to 6,000 characters.</span><span id="request-count" class="hint">0 / 6,000</span></div>
+      <div class="control-row">
+        <div class="mode-control"><label for="mode">Inference mode</label><select id="mode"><option value="live">Live — assessment API</option><option value="sample">Offline fixture — no model call</option></select></div>
+        <div class="button-row"><button type="button" id="example" class="secondary">Load example</button><button type="button" id="analyze">Validate request</button></div>
+      </div>
+    </section>
+
+    <p id="status" class="status-line" role="status" aria-live="polite"></p>
+
+    <section class="panel" id="clarify" hidden aria-labelledby="clarify-title">
+      <div class="section-heading"><span class="step-number">02</span><div><p class="eyebrow">HUMAN REVIEW</p><h2 id="clarify-title">Resolve gaps before planning</h2></div></div>
+      <p id="model" class="model-line"></p>
+      <div id="reviewSummary" class="review-summary"></div>
+      <div class="clarification-block"><h3>Questions to resolve</h3><ul id="followups"></ul></div>
+      <div id="issueList" class="issue-list"></div>
+      <div class="track-choice"><label for="track">Confirm the role track</label><select id="track"></select></div>
+      <section id="customRoleFields" class="custom-role" hidden aria-labelledby="custom-role-title">
+        <h3 id="custom-role-title">Define this role</h3>
+        <p class="hint">Use job-related criteria only. Answers remain unverified.</p>
+        <div class="field-grid">
+          <div class="field-box"><label for="custom-title">Role title</label><input id="custom-title" maxlength="200" autocomplete="off"></div>
+          <div class="field-box"><label for="custom-industry">Industry or domain</label><input id="custom-industry" maxlength="200" autocomplete="off"></div>
+          <div class="field-box"><label for="custom-responsibilities">Responsibilities and systems</label><textarea id="custom-responsibilities" maxlength="2000"></textarea></div>
+          <div class="field-box"><label for="custom-must-have-skills">Essential skills</label><textarea id="custom-must-have-skills" maxlength="2000" placeholder="Separate skills with commas or lines"></textarea></div>
+          <div class="field-box"><label for="custom-preferred-skills">Preferred or trainable skills</label><textarea id="custom-preferred-skills" maxlength="2000"></textarea></div>
+          <div class="field-box"><label for="custom-adjacent-titles">Adjacent role titles</label><textarea id="custom-adjacent-titles" maxlength="2000"></textarea></div>
+          <div class="field-box"><label for="custom-sourcing-keywords">Search keywords</label><textarea id="custom-sourcing-keywords" maxlength="2000"></textarea></div>
+          <div class="field-box"><label for="custom-experience-range">Confirmed experience range</label><input id="custom-experience-range" maxlength="300" placeholder="Example: 2–4 years"></div>
+          <div class="field-box wide-field"><label for="custom-assessment">Practical assessment idea</label><textarea id="custom-assessment" maxlength="2000"></textarea></div>
+        </div>
+      </section>
+      <h3>Confirm the hiring details</h3>
+      <p class="hint">Answers are human-entered, not independently verified. Leave gaps open only when necessary.</p>
+      <div id="fields" class="field-grid"></div>
+      <details class="compensation-form">
+        <summary>Optional compensation evidence</summary>
+        <p class="hint">No source means no salary estimate. Enter a dated budget or benchmark.</p>
+        <div class="field-grid compact-grid">
+          <div><label for="targetCurrency">Target currency</label><select id="targetCurrency"><option value="">Confirm currency</option><option>INR</option><option>USD</option><option>GBP</option><option>EUR</option><option>CAD</option><option>AUD</option><option>SGD</option></select></div>
+          <div><label for="targetPeriod">Target pay period</label><select id="targetPeriod"><option value="">Confirm period</option><option>annual</option><option>monthly</option><option>hourly</option></select></div>
+          <div><label for="targetBasis">Target pay basis</label><select id="targetBasis"><option value="">Confirm basis</option><option>base salary</option><option>total compensation</option></select></div>
+          <div><label for="evidenceRole">Evidence role</label><input id="evidenceRole"></div>
+          <div><label for="evidenceEmployment">Evidence employment type</label><input id="evidenceEmployment"></div>
+          <div><label for="evidenceBasis">Evidence pay basis</label><select id="evidenceBasis"><option value="">Select basis</option><option>base salary</option><option>total compensation</option></select></div>
+          <div><label for="sourceId">Reviewed source ID, if applicable</label><input id="sourceId" placeholder="instahyre-ai-early"></div>
+          <div><label for="low">Lower bound</label><input id="low" type="number" min="0" step="any"></div>
+          <div><label for="high">Upper bound</label><input id="high" type="number" min="0" step="any"></div>
+          <div><label for="currency">Currency</label><input id="currency" placeholder="INR"></div>
+          <div><label for="period">Pay period</label><input id="period" placeholder="Annual, monthly, hourly"></div>
+          <div><label for="sourceType">Evidence type</label><select id="sourceType"><option value="">Select evidence type</option><option value="approved internal budget">Approved internal budget</option><option value="external benchmark">External benchmark</option></select></div>
+          <div><label for="sourceDate">Source date</label><input id="sourceDate" type="date"></div>
+          <div><label for="geography">Geography</label><input id="geography" placeholder="City, region, country"></div>
+          <div><label for="roleLevel">Role level</label><input id="roleLevel" placeholder="Confirmed role and level"></div>
+          <div class="wide-field"><label for="source">Source name or approved budget note</label><input id="source" placeholder="Report URL/title or internal approval reference"></div>
+        </div>
+      </details>
+      <div class="action-row"><button type="button" id="generate">Generate reviewed draft</button></div>
+    </section>
+
+    <section class="panel report-panel" id="result" hidden aria-labelledby="result-title">
+      <div class="section-heading"><span class="step-number">03</span><div><p class="eyebrow">RECRUITER DECISION SUPPORT</p><h2 id="result-title">Hiring plan draft</h2></div></div>
+      <p id="reportMeta" class="notice"></p>
+      <div id="output" class="report-sections"></div>
+      <div class="export-actions" id="export"><button type="button" id="download">Download JSON</button><button type="button" id="print" class="secondary">Print or save PDF</button></div>
+      <p class="hint">Review every claim and assumption before sharing.</p>
+    </section>
+    <footer><span>HireBrief · Local assessment prototype</span><span>Human review required · No candidate search</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,309 @@
+{
+  "provenance": {
+    "mode": "offline fixture - no model call",
+    "model": "Offline fixture - no model called",
+    "deployment": null,
+    "request": "We need a specialist to stabilize paper archives and document preservation outcomes.",
+    "scenario": "Synthetic museum conservation role; no candidate data."
+  },
+  "report": {
+    "status": "Draft \u2014 human review required",
+    "health": {
+      "confirmed": {
+        "outcome": {
+          "value": "Reduce museum archive restoration backlog by 15%.",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "scope": {
+          "value": "Assess paper condition; stabilize archives; document outcomes.",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "seniority": {
+          "value": "Independent specialist",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "employment": {
+          "value": "Full-time",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "location": {
+          "value": "Chennai hybrid",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "skills": {
+          "value": "Must-have: microscopy, condition assessment; trainable: digital imaging",
+          "source": "Human-entered during clarification; not independently verified"
+        },
+        "timeline": {
+          "value": "Within 90 days",
+          "source": "Human-entered during clarification; not independently verified"
+        }
+      },
+      "unknown": [
+        "budget"
+      ],
+      "assumptions": {
+        "budget": "Not supplied; no value inferred. Human confirmation required."
+      },
+      "missing_evidence": [
+        "Confirm budget before advertising.",
+        "Dated compensation evidence for the confirmed location and level"
+      ],
+      "ambiguous": [],
+      "contradictory": [],
+      "model_uncertainty": {
+        "outcome": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "scope": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "seniority": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "employment": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "location": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "skills": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "budget": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        },
+        "timeline": {
+          "probability": 0.15,
+          "interpretation": "Likely missing",
+          "status": "Uncalibrated decision estimate; verify against the request"
+        }
+      },
+      "recommendation_sources": {
+        "user_confirmed": [
+          "employment",
+          "location",
+          "outcome",
+          "scope",
+          "seniority",
+          "skills",
+          "timeline"
+        ],
+        "model_decisions": "Uncalibrated decision signals; provenance labels live versus fixture.",
+        "template_recommendations": "Custom-role suggestions from manager-entered fields; verify relevance.",
+        "unsupported_assumptions": [
+          "budget"
+        ]
+      },
+      "fairness_review": "Request, answers, custom-role fields, and compensation metadata passed local checks. Human review remains required.",
+      "caveat": "Model estimates are not facts. The human-entered information is unverified and must be checked with the hiring manager."
+    },
+    "role": {
+      "title": "Museum Collections Conservator",
+      "seniority": "Independent specialist",
+      "seniority_basis": "User-confirmed level; distinct from years of experience.",
+      "employment_type": "Full-time",
+      "location_assumption": "Chennai hybrid",
+      "business_outcome": "Reduce museum archive restoration backlog by 15%.",
+      "scope": "Assess paper condition; stabilize archives; document outcomes.",
+      "responsibilities": [
+        "Assess and stabilize paper archives",
+        "document treatment results.",
+        "Assess paper condition; stabilize archives; document outcomes."
+      ],
+      "must_have_skills": [
+        "Paper conservation",
+        "condition assessment",
+        "microscopy"
+      ],
+      "confirmed_essential_skills": [
+        "microscopy",
+        "condition assessment"
+      ],
+      "role_skill_source": "Hiring-manager custom input; verify before use",
+      "skills_to_confirm_with_manager": "Must-have: microscopy, condition assessment; trainable: digital imaging",
+      "preferred_skills": [
+        "Digital cataloging"
+      ],
+      "experience_range": "Evidence using archival paper treatment methods",
+      "employment_details": "Full-time",
+      "success_measures": [
+        "Reduce museum archive restoration backlog by 15%."
+      ],
+      "recommendation_basis": "Custom role fields",
+      "timeline": "Within 90 days",
+      "interview_stages": [
+        "Recruiter validates scope and constraints",
+        "Structured technical discussion",
+        "Job-relevant practical assessment",
+        "Human hiring-manager review"
+      ]
+    },
+    "candidate_target": {
+      "ideal_profile": {
+        "summary": "Role-specific profile for Museum Collections Conservator; validate capabilities against confirmed responsibilities.",
+        "capabilities": [
+          "Paper conservation",
+          "condition assessment",
+          "microscopy",
+          "Digital cataloging"
+        ]
+      },
+      "minimum_viable_profile": {
+        "summary": "Candidates showing evidence for manager-entered essential skills for Museum Collections Conservator; verify through job-related evidence.",
+        "essential_capabilities": [
+          "Paper conservation",
+          "condition assessment",
+          "microscopy"
+        ]
+      },
+      "adjacent_titles": [
+        "Archive Conservator"
+      ],
+      "likely_backgrounds": "Museum conservation"
+    },
+    "discovery": {
+      "channels": [
+        "LinkedIn Recruiter",
+        "Relevant job boards",
+        "Professional communities and open-source groups"
+      ],
+      "source_company_categories": [
+        "Museum conservation teams"
+      ],
+      "boolean_search": "(\"Museum Collections Conservator\" OR \"Archive Conservator\") AND (\"Paper conservation\" OR \"condition assessment\") AND (\"paper restoration\" OR \"archival preservation\") AND (\"Museum conservation\") AND (\"digital imaging\" OR microscopy OR \"condition assessment\")",
+      "linkedin_search": "(\"Museum Collections Conservator\" OR \"Archive Conservator\") AND (\"Paper conservation\" OR \"condition assessment\") AND (\"paper restoration\" OR \"archival preservation\") AND (\"Museum conservation\") AND (\"digital imaging\" OR microscopy OR \"condition assessment\")",
+      "job_board_search": "Archive Conservator OR digital imaging OR microscopy OR condition assessment",
+      "sourcing_steps": [
+        "Start with adjacent titles and one core skill cluster",
+        "Broaden geography only after location approval",
+        "Record search date and filters; validate results manually"
+      ],
+      "evidence_limit": "Strategy only. No live search, candidate data, or company hiring claim was used."
+    },
+    "selection": {
+      "resume_filters": [
+        {
+          "criterion": "Paper conservation",
+          "evidence_to_verify": "Provide a work example showing Paper conservation, personal ownership, and outcomes."
+        },
+        {
+          "criterion": "condition assessment",
+          "evidence_to_verify": "Provide a work example showing condition assessment, personal ownership, and outcomes."
+        },
+        {
+          "criterion": "microscopy",
+          "evidence_to_verify": "Provide direct job-related evidence for microscopy."
+        }
+      ],
+      "knockout_criteria": "Use only essential, confirmed job-related requirements. Missing resume evidence is not proof of inability.",
+      "screening_questions": [
+        {
+          "question": "How would you measure progress toward: Reduce museum archive restoration backlog by 15%.?",
+          "strong_evidence": "A baseline, measurement method, and realistic target"
+        },
+        {
+          "question": "Describe evidence of condition assessment in a relevant project.",
+          "strong_evidence": "Specific personal contribution, decisions, and outcomes"
+        },
+        {
+          "question": "How would you deliver this outcome: Assess and stabilize paper archives; document treatment results.?",
+          "strong_evidence": "A practical plan, risks, validation, and human review"
+        },
+        {
+          "question": "Describe a work example using microscopy.",
+          "strong_evidence": "Direct personal contribution and job-related results for microscopy"
+        },
+        {
+          "question": "Describe a work example using condition assessment.",
+          "strong_evidence": "Direct personal contribution and job-related results for condition assessment"
+        }
+      ],
+      "scorecard": [
+        {
+          "dimension": "Relevant build experience",
+          "weight_percent": 30,
+          "evidence_to_seek": "Shipped systems, personal ownership, complexity, and measurable outcomes"
+        },
+        {
+          "dimension": "Role-critical skills",
+          "weight_percent": 25,
+          "evidence_to_seek": "Provide a work example showing Paper conservation, personal ownership, and outcomes.; Provide a work example showing condition assessment, personal ownership, and outcomes.; Provide direct job-related evidence for microscopy."
+        },
+        {
+          "dimension": "Problem and domain fit",
+          "weight_percent": 20,
+          "evidence_to_seek": "Similar problem type, users, constraints, and scope"
+        },
+        {
+          "dimension": "Execution and collaboration",
+          "weight_percent": 15,
+          "evidence_to_seek": "Trade-offs, communication, and cross-functional decisions"
+        },
+        {
+          "dimension": "Nice-to-have capability",
+          "weight_percent": 10,
+          "evidence_to_seek": "Digital cataloging"
+        }
+      ],
+      "rating_scale": {
+        "1": "No relevant evidence, or material concern.",
+        "3": "Sound evidence meeting the confirmed requirement.",
+        "5": "Strong owned example with measurable outcomes.",
+        "calculation": "Weighted score (0\u2013100) = \u03a3((rating \u2212 1) \u00d7 weight_percent) \u00f7 4; document evidence for every rating."
+      },
+      "assessment": {
+        "task": "Review a synthetic condition case and propose a treatment plan. Measure progress toward: Reduce museum archive restoration backlog by 15%. In scope: Assess paper condition; stabilize archives; document outcomes.",
+        "evaluation": [
+          "Provide a work example showing Paper conservation, personal ownership, and outcomes.",
+          "Provide a work example showing condition assessment, personal ownership, and outcomes.",
+          "Provide direct job-related evidence for microscopy."
+        ],
+        "timebox": "Set a reasonable, disclosed time limit with the hiring manager"
+      },
+      "red_flags": [
+        "Unsupported claims need verification",
+        "Assessment misses confirmed role scope",
+        "Inconsistent evidence requires a follow-up question"
+      ],
+      "rejection_criteria": "Human review of documented evidence against confirmed essential criteria. Do not infer inability from absent resume details or use protected traits."
+    },
+    "compensation": {
+      "range": null,
+      "confidence": "Insufficient evidence",
+      "evidence": null,
+      "published_reference_evidence": [],
+      "note": "No sourced market range or approved budget was supplied. Do not infer a salary; obtain dated evidence for the confirmed geography, level, and employment type.",
+      "upward_factors": [
+        "Scarce production skills",
+        "Higher ownership",
+        "Competitive market positioning"
+      ],
+      "downward_factors": [
+        "Reduced scope",
+        "Trainable skills",
+        "Different employment terms"
+      ]
+    },
+    "limitations": [
+      "Role recommendations are templates; custom roles rely on manager-entered criteria.",
+      "Decision probabilities are uncalibrated signals without written model rationale.",
+      "No live market or candidate source is connected.",
+      "Human review must verify assumptions, criteria, and compensation evidence."
+    ]
+  }
+}
